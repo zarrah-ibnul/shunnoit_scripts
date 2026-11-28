@@ -1,0 +1,9 @@
+টেমপ্লেট করে নিতে হবে - এবং আগের সব অনু তে এই টেমপ্লেট সেট করার জন্য অনু ডিলিট করলেই এই টেমপ্লেট এর মাধ্যমে এড হবে।
+epon onu-config-template onu-auto
+cmd-sequence 001 epon onu all-port ctc loopback detect
+cmd-sequence 002 epon onu all-port ctc notify loopback
+cmd-sequence 003 epon sla upstream pir 1000000 cir 1000
+cmd-sequence 004 epon sla downstream pir 1000000 cir 1000
+!
+interface EPON0/1
+epon pre-config-template onu-auto binded-onu-llid 1-64
