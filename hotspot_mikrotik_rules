@@ -71,109 +71,109 @@ set servers=8.8.8.8,1.1.1.1
 
 
 /ip firewall address-list
-add address=tnrsoft.com comment=11-08-25 list=SmartISP
-add address=server1.tnrsoft.com comment=11-08-25 list=SmartISP
-add address=server2.tnrsoft.com comment=11-08-25 list=SmartISP
-add address=server3.tnrsoft.com comment=11-08-25 list=SmartISP
-add address=server4.tnrsoft.com comment=11-08-25 list=SmartISP
-add address=server5.tnrsoft.com comment=11-08-25 list=SmartISP
-add address=isp.tnrsoft.com comment=11-08-25 list=SmartISP
-add address=server1.ispbill.com comment=11-08-25 list=SmartISP
-add address=server2.ispbill.com comment=11-08-25 list=SmartISP
-add address=server3.ispbill.com comment=11-08-25 list=SmartISP
-add address=server4.ispbill.com comment=11-08-25 list=SmartISP
-add address=server5.ispbill.com comment=11-08-25 list=SmartISP
-add address=ispbiller.com comment=11-08-25 list=SmartISP
-add address=payment.ispbiller.com comment=11-08-25 list=SmartISP
-add address=muktowifi.com comment=11-08-25 list=SmartISP
-add address=login.muktowifi.com comment=11-08-25 list=SmartISP
-add address=admin.muktowifi.com comment=11-08-25 list=SmartISP
-add address=shurjopay.com.bd comment=11-08-25 list=SmartISP
-add address=ipn.bangla.express comment=11-08-25 list=SmartISP
-add address=payment.mynagad.com comment=11-08-25 list=SmartISP
-add address=cybersource.com comment=11-08-25 list=SmartISP
-add address=ecom1.dutchbanglabank.com comment=11-08-25 list=SmartISP
-add address=securepayments.bracbank.com comment=11-08-25 list=SmartISP
-add address=ipaysafe.islamibankbd.com comment=11-08-25 list=SmartISP
-add address=ibanking.tblbd.com comment=11-08-25 list=SmartISP
-add address=citytouch.com.bd comment=11-08-25 list=SmartISP
-add address=mybank.bankasia-bd.com comment=11-08-25 list=SmartISP
-add address=skybanking.ebl-bd.com comment=11-08-25 list=SmartISP
-add address=googletagmanager.com comment=11-08-25 list=SmartISP
-add address=epay.thecitybank.com comment=11-08-25 list=SmartISP
-add address=app.ipay.com.bd comment=11-08-25 list=SmartISP
-add address=okwalletpayment.onebank.com.bd comment=11-08-25 list=SmartISP
-add address=payment.portpos.com comment=11-08-25 list=SmartISP
-add address=mbank.mutualtrustbank.com comment=11-08-25 list=SmartISP
-add address=mpi.itcbd.com comment=11-08-25 list=SmartISP
-add address=ecom.dutchbanglabank.com comment=11-08-25 list=SmartISP
-add address=pib.primebank.com.bd comment=11-08-25 list=SmartISP
-add address=api.dmoney.com.bd comment=11-08-25 list=SmartISP
-add address=ajax.googleapis.com comment=11-08-25 list=SmartISP
-add address=cdn.tiny.cloud comment=11-08-25 list=SmartISP
-add address=merchant.aamarpay.com comment=11-08-25 list=SmartISP
-add address=mfs.aamarpay.com comment=11-08-25 list=SmartISP
-add address=api.ipify.org comment=11-08-25 list=SmartISP
-add address=cpp.bka.sh comment=11-08-25 list=SmartISP
-add address=promo.cpp.bkash.com comment=11-08-25 list=SmartISP
-add address=shop.bkash.com comment=11-08-25 list=SmartISP
-add address=cellfinpay.islamibankbd.com comment=11-08-25 list=SmartISP
-add address=cdnjs.cloudflare.com comment=11-08-25 list=SmartISP
-add address=cdn.tailwindcss.com comment=11-08-25 list=SmartISP
-add address=nagad.aamarpay.com comment=11-08-25 list=SmartISP
-add address=seal.digicert.com comment=11-08-25 list=SmartISP
-add address=checkoutbg.pay.bka.sh comment=11-08-25 list=SmartISP
-add address=signaler-pa.clients6.google.com comment=11-08-25 list=SmartISP
-add address=103.213.38.0/24 comment=11-08-25 list=SmartISP
-add address=203.26.151.0/24 comment=11-08-25 list=SmartISP
-add address=max.muktowifi.com comment=11-08-25 list=SmartISP
-add address=login.ispbill.com comment=11-08-25 list=SmartISP
-add address=process.ispbill.com comment=11-08-25 list=SmartISP
-add address=s1.ispeasy.net comment=11-08-25 list=SmartISP
-add address=s2.ispeasy.net comment=11-08-25 list=SmartISP
-add address=s3.ispeasy.net comment=11-08-25 list=SmartISP
-add address=s4.ispeasy.net comment=11-08-25 list=SmartISP
-add address=s5.ispeasy.net comment=11-08-25 list=SmartISP
-add address=securepay.shurjopayment.com comment=11-08-25 list=SmartISP
-add address=admin.shurjopayment.com comment=11-08-25 list=SmartISP
-add address=fonts.googleapis.com comment=11-08-25 list=SmartISP
-add address=ispbill.com comment=11-08-25 list=SmartISP
-add address=www.google-analytics.com comment=11-08-25 list=SmartISP
-add address=payment.bkash.com comment=11-08-25 list=SmartISP
-add address=engine.shurjopayment.com comment=11-08-25 list=SmartISP
-add address=js-agent.newrelic.com comment=11-08-25 list=SmartISP
+add address=tnrsoft.com comment=11-08-25 list=NetFee
+add address=server1.tnrsoft.com comment=11-08-25 list=NetFee
+add address=server2.tnrsoft.com comment=11-08-25 list=NetFee
+add address=server3.tnrsoft.com comment=11-08-25 list=NetFee
+add address=server4.tnrsoft.com comment=11-08-25 list=NetFee
+add address=server5.tnrsoft.com comment=11-08-25 list=NetFee
+add address=isp.tnrsoft.com comment=11-08-25 list=NetFee
+add address=server1.ispbill.com comment=11-08-25 list=NetFee
+add address=server2.ispbill.com comment=11-08-25 list=NetFee
+add address=server3.ispbill.com comment=11-08-25 list=NetFee
+add address=server4.ispbill.com comment=11-08-25 list=NetFee
+add address=server5.ispbill.com comment=11-08-25 list=NetFee
+add address=ispbiller.com comment=11-08-25 list=NetFee
+add address=payment.ispbiller.com comment=11-08-25 list=NetFee
+add address=muktowifi.com comment=11-08-25 list=NetFee
+add address=login.muktowifi.com comment=11-08-25 list=NetFee
+add address=admin.muktowifi.com comment=11-08-25 list=NetFee
+add address=shurjopay.com.bd comment=11-08-25 list=NetFee
+add address=ipn.bangla.express comment=11-08-25 list=NetFee
+add address=payment.mynagad.com comment=11-08-25 list=NetFee
+add address=cybersource.com comment=11-08-25 list=NetFee
+add address=ecom1.dutchbanglabank.com comment=11-08-25 list=NetFee
+add address=securepayments.bracbank.com comment=11-08-25 list=NetFee
+add address=ipaysafe.islamibankbd.com comment=11-08-25 list=NetFee
+add address=ibanking.tblbd.com comment=11-08-25 list=NetFee
+add address=citytouch.com.bd comment=11-08-25 list=NetFee
+add address=mybank.bankasia-bd.com comment=11-08-25 list=NetFee
+add address=skybanking.ebl-bd.com comment=11-08-25 list=NetFee
+add address=googletagmanager.com comment=11-08-25 list=NetFee
+add address=epay.thecitybank.com comment=11-08-25 list=NetFee
+add address=app.ipay.com.bd comment=11-08-25 list=NetFee
+add address=okwalletpayment.onebank.com.bd comment=11-08-25 list=NetFee
+add address=payment.portpos.com comment=11-08-25 list=NetFee
+add address=mbank.mutualtrustbank.com comment=11-08-25 list=NetFee
+add address=mpi.itcbd.com comment=11-08-25 list=NetFee
+add address=ecom.dutchbanglabank.com comment=11-08-25 list=NetFee
+add address=pib.primebank.com.bd comment=11-08-25 list=NetFee
+add address=api.dmoney.com.bd comment=11-08-25 list=NetFee
+add address=ajax.googleapis.com comment=11-08-25 list=NetFee
+add address=cdn.tiny.cloud comment=11-08-25 list=NetFee
+add address=merchant.aamarpay.com comment=11-08-25 list=NetFee
+add address=mfs.aamarpay.com comment=11-08-25 list=NetFee
+add address=api.ipify.org comment=11-08-25 list=NetFee
+add address=cpp.bka.sh comment=11-08-25 list=NetFee
+add address=promo.cpp.bkash.com comment=11-08-25 list=NetFee
+add address=shop.bkash.com comment=11-08-25 list=NetFee
+add address=cellfinpay.islamibankbd.com comment=11-08-25 list=NetFee
+add address=cdnjs.cloudflare.com comment=11-08-25 list=NetFee
+add address=cdn.tailwindcss.com comment=11-08-25 list=NetFee
+add address=nagad.aamarpay.com comment=11-08-25 list=NetFee
+add address=seal.digicert.com comment=11-08-25 list=NetFee
+add address=checkoutbg.pay.bka.sh comment=11-08-25 list=NetFee
+add address=signaler-pa.clients6.google.com comment=11-08-25 list=NetFee
+add address=103.213.38.0/24 comment=11-08-25 list=NetFee
+add address=203.26.151.0/24 comment=11-08-25 list=NetFee
+add address=max.muktowifi.com comment=11-08-25 list=NetFee
+add address=login.ispbill.com comment=11-08-25 list=NetFee
+add address=process.ispbill.com comment=11-08-25 list=NetFee
+add address=s1.ispeasy.net comment=11-08-25 list=NetFee
+add address=s2.ispeasy.net comment=11-08-25 list=NetFee
+add address=s3.ispeasy.net comment=11-08-25 list=NetFee
+add address=s4.ispeasy.net comment=11-08-25 list=NetFee
+add address=s5.ispeasy.net comment=11-08-25 list=NetFee
+add address=securepay.shurjopayment.com comment=11-08-25 list=NetFee
+add address=admin.shurjopayment.com comment=11-08-25 list=NetFee
+add address=fonts.googleapis.com comment=11-08-25 list=NetFee
+add address=ispbill.com comment=11-08-25 list=NetFee
+add address=www.google-analytics.com comment=11-08-25 list=NetFee
+add address=payment.bkash.com comment=11-08-25 list=NetFee
+add address=engine.shurjopayment.com comment=11-08-25 list=NetFee
+add address=js-agent.newrelic.com comment=11-08-25 list=NetFee
 add address=tc-customer-ui-backend.pgw-tc.pay.bka.sh comment=11-08-25 list=\
-    SmartISP
-add address=bam.nr-data.net comment=11-08-25 list=SmartISP
-add address=fonts.gstatic.com comment=11-08-25 list=SmartISP
-add address=static.cloudflareinsights.com comment=11-08-25 list=SmartISP
-add address=secure.aamarpay.com comment=11-08-25 list=SmartISP
-add address=cdn.jsdelivr.net comment=11-08-25 list=SmartISP
-add address=code.jquery.com comment=11-08-25 list=SmartISP
-add address=stackpath.bootstrapcdn.com comment=11-08-25 list=SmartISP
-add address=www.googletagmanager.com comment=11-08-25 list=SmartISP
-add address=aamarpay.com comment=11-08-25 list=SmartISP
+    NetFee
+add address=bam.nr-data.net comment=11-08-25 list=NetFee
+add address=fonts.gstatic.com comment=11-08-25 list=NetFee
+add address=static.cloudflareinsights.com comment=11-08-25 list=NetFee
+add address=secure.aamarpay.com comment=11-08-25 list=NetFee
+add address=cdn.jsdelivr.net comment=11-08-25 list=NetFee
+add address=code.jquery.com comment=11-08-25 list=NetFee
+add address=stackpath.bootstrapcdn.com comment=11-08-25 list=NetFee
+add address=www.googletagmanager.com comment=11-08-25 list=NetFee
+add address=aamarpay.com comment=11-08-25 list=NetFee
 add address=checkout-customer-ui-backend.pgw-checkout.pay.bka.sh comment=\
-    11-08-25 list=SmartISP
-add address=client.pay.bka.sh comment=11-08-25 list=SmartISP
-add address=scripts.pay.bka.sh comment=11-08-25 list=SmartISP
-add address=bkash.aamarpay.com comment=11-08-25 list=SmartISP
-add address=unpkg.com comment=11-08-25 list=SmartISP
-add address=cdn.aamarpay.com comment=11-08-25 list=SmartISP
-add address=centinelapi.cardinalcommerce.com comment=11-08-25 list=SmartISP
+    11-08-25 list=NetFee
+add address=client.pay.bka.sh comment=11-08-25 list=NetFee
+add address=scripts.pay.bka.sh comment=11-08-25 list=NetFee
+add address=bkash.aamarpay.com comment=11-08-25 list=NetFee
+add address=unpkg.com comment=11-08-25 list=NetFee
+add address=cdn.aamarpay.com comment=11-08-25 list=NetFee
+add address=centinelapi.cardinalcommerce.com comment=11-08-25 list=NetFee
 add address=accosa-ivs.s3.ap-south-1.amazonaws.com comment=11-08-25 list=\
-    SmartISP
-add address=writer.cardinalcommerce.com comment=11-08-25 list=SmartISP
-add address=epay-comm.sslcommerz.com comment=11-08-25 list=SmartISP
-add address=epay-gw.sslcommerz.com comment=11-08-25 list=SmartISP
-add address=securepay.sslcommerz.com comment=11-08-25 list=SmartISP
-add address=epay.sslcommerz.com comment=11-08-25 list=SmartISP
-add address=api-epay.sslcommerz.com comment=11-08-25 list=SmartISP
-add address=geo.cardinalcommerce.com comment=11-08-25 list=SmartISP
-add address=s1.ispbiller.com comment=11-08-25 list=SmartISP
-add address=s2.ispbiller.com comment=11-08-25 list=SmartISP
-add address=s3.ispbiller.com comment=11-08-25 list=SmartISP
-add address=s4.ispbiller.com comment=11-08-25 list=SmartISP
+    NetFee
+add address=writer.cardinalcommerce.com comment=11-08-25 list=NetFee
+add address=epay-comm.sslcommerz.com comment=11-08-25 list=NetFee
+add address=epay-gw.sslcommerz.com comment=11-08-25 list=NetFee
+add address=securepay.sslcommerz.com comment=11-08-25 list=NetFee
+add address=epay.sslcommerz.com comment=11-08-25 list=NetFee
+add address=api-epay.sslcommerz.com comment=11-08-25 list=NetFee
+add address=geo.cardinalcommerce.com comment=11-08-25 list=NetFee
+add address=s1.ispbiller.com comment=11-08-25 list=NetFee
+add address=s2.ispbiller.com comment=11-08-25 list=NetFee
+add address=s3.ispbiller.com comment=11-08-25 list=NetFee
+add address=s4.ispbiller.com comment=11-08-25 list=NetFee
 
 
 
@@ -234,5 +234,5 @@ add disabled=yes name=admin
 
 
 /ip hotspot walled-garden ip
-add action=accept comment=SmartISP_Sync_11-08-2025 disabled=no \
-    dst-address-list=SmartISP
+add action=accept comment=NetFee_Sync_11-08-2025 disabled=no \
+    dst-address-list=NetFee
